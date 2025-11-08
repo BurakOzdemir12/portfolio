@@ -3,8 +3,8 @@ import Globe from "react-globe.gl";
 import Button from "../components/Button.jsx";
 
 const About = () => {
-    const CV_URL = "https://drive.google.com/uc?export=download&id=1idxejPXVzaR7tTXEy2ntS3KB-PbQGD--"
-    const CV_URL2 = "https://drive.google.com/uc?export=download&id=11hFzWlMp5D6rpkF02MAj2Ng8wyKdWIdo"
+    const CV_URL = "https://drive.google.com/uc?export=download&id=1NXZYYfGkTMlcZ1_x23BU0WhHayvfW0F2"
+    const CV_URL2 = "https://drive.google.com/uc?export=download&id=1HlpSkJHt2Ef_-zEQfuTblJBhuwvPcgAn"
     const [hasCopied, setHasCopied] = useState(false);
     const handleCopy = () => {
         navigator.clipboard.writeText("burakozdemir.1223@gmail.com");
@@ -58,7 +58,7 @@ const About = () => {
                         <p className="grid-subtext">I'm based in Ankara, Turkiye</p>
                         <a href="#contact">
 
-                        <Button  name="Contact Me" isBeam containerClass="w-full mt-10  "/>
+                            <Button name="Contact Me" isBeam containerClass="w-full mt-10  "/>
                         </a>
                     </div>
                 </div>
@@ -87,16 +87,16 @@ const About = () => {
                                target="_blank"
                                rel="noopener" href="https://brk12.itch.io/"> My Games on Itch.io
                             </a>
-                                <a
-                                    className=" mt-2 grid-subtext lg:text-lg md:text-xl font-medium text-gray_gradient text-white"
-                                    target="_blank"
-                                    rel="noopener" href={CV_URL}> Game Developer CV ⬇️
-                                </a>
-                                <a
-                                    className=" mt-2 grid-subtext lg:text-lg md:text-xl font-medium text-gray_gradient text-white"
-                                    target="_blank"
-                                    rel="noopener" href={CV_URL2}> FullStack Developer CV ⬇️
-                                </a>
+                            <a
+                                className=" mt-2 grid-subtext lg:text-lg md:text-xl font-medium text-gray_gradient text-white"
+                                target="_blank"
+                                rel="noopener" href={CV_URL}> Game Developer CV ⬇️
+                            </a>
+                            <a
+                                className=" mt-2 grid-subtext lg:text-lg md:text-xl font-medium text-gray_gradient text-white"
+                                target="_blank"
+                                rel="noopener" href={CV_URL2}> FullStack Developer CV ⬇️
+                            </a>
                         </div>
                     </div>
                 </div>
