@@ -62,7 +62,7 @@ const Hero = () => {
                         />
                     </HeroCamera>
                     <group>
-                        <Target position={sizes.targetPosition}/>
+                        {/*<Target position={sizes.targetPosition}/>*/}
                         <ReactLogo position={sizes.reactLogoPosition}/>
                         <UnityLogo position={sizes.unityLogoPosition}/>
                     </group>
